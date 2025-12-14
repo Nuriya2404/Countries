@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/main.css">
+    <title>COUNTRIES</title>
+    <style type="text/tailwindcss"></style>
+</head>
+<body>
+    <header class="py-[20px] shadow-md">
+        <div class="containers flex items-center justify-between">
+            <h1 class="font-bold text-[25px] title">Countries</h1>
+            <div class="flex items-center gap-[30px]">
+                <button class="like-btn btn px-[16px] py-[8px] bg-gray-100 rounded-full text-[14px] font-medium hover:bg-gray-400 transition" >Like <span>0</span></button>
+                <button class="saved-btn px-[16px] py-[8px] bg-gray-100 rounded-full text-[14px] font-medium hover:bg-gray-400 transition">Saved <span>0</span></button>
+                <button onclick="handleModeClick()" class="px-[16px] py-[8px] bg-gray-100 rounded-full text-[14px] font-medium hover:bg-gray-400 transition" >Mode</button>
+                <button onclick="handleCreateCountry()" class="btn px-[16px] py-[8px] bg-gray-100 rounded-full text-[14px] font-medium hover:bg-gray-400 transition" >Create</button>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="py-[40px]">
+            <div class="containers">
+                <div class="flex items-center justify-between">
+                    <input class="search-input border-[1px] w-[200px] py-[5px] pl-[10px] rounded-[12px] border-gray-300 focus:border-indigo-500 focus:ring-4 focus:ring-indigo-100 outline-none transition" type="text" placeholder="Searching...">
+                    <select class="country-select border-[1px] w-[200px] py-[5px] px-[5px] rounded-xl border-gray-300 focus:border-indigo-500 focus:ring-4 focus:ring-indigo-100 outline-none transition text-gray-700 cursor-pointer">
+                        <option value="all">All</option>
+                    </select>
+                </div>
+                <ul class="country-list flex justify-between flex-wrap gap-[20px] mt-10"></ul>
+            </div>
+        </section>
+    </main>
+
+    <div id="wrapper" class="modal-wrapper duration-300 scale-[0] flex items-center justify-center fixed top-0 bottom-0 left-0 right-0 backdrop-blur-[5px] bg-[#00000099]">
+        <div class="modal-inner w-[600px] h-[300px] bg-white absolute p-5 rounded-md"></div>
+    </div>
+    
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="./js/countries.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>

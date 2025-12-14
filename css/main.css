@@ -1,0 +1,40 @@
+:root{
+    --clr-body: rgb(168, 168, 168);
+    --clr-text: black;
+    --clr-item: rgb(227, 227, 227);
+    --clr-action: black;
+}
+
+.dark{
+    --clr-body:black;
+    --clr-text: white;
+    --bg-item: rgba(140, 140, 140, 0.543);
+    --clr-action: white;
+}
+
+body{
+    background-color: var(--clr-body);
+}
+
+.containers{
+    width: 1300px;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+.title{
+    color: var(--clr-text);
+}
+/* .btn{
+    color: var(--clr-text);
+} */
+.country-item{
+    background-color: var(--bg-item);
+    color: var(--clr-text);
+}
+.search-input, .country-select{
+    color: var(--clr-text);
+}
+.search-input::placeholder{
+    color: var(--clr-text);
+}
